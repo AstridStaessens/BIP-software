@@ -1,0 +1,11 @@
+@BIPBackend_HostAddress = http://localhost:5095
+
+GET {{BIPBackend_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{BIPBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
